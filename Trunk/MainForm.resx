@@ -1,0 +1,434 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <metadata name="_menuStrip.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>496, 17</value>
+  </metadata>
+  <metadata name="_deleteRowsContextMenu.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>609, 17</value>
+  </metadata>
+  <metadata name="_materialDeleteRowContextMenu.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>301, 56</value>
+  </metadata>
+  <metadata name="_angleContextMenu.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>335, 17</value>
+  </metadata>
+  <metadata name="transOutDataSetBindingSource.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 95</value>
+  </metadata>
+  <metadata name="_errorProvider.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>802, 17</value>
+  </metadata>
+  <metadata name="$this.TrayHeight" type="System.Int32, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>34</value>
+  </metadata>
+  <metadata name="_helpToolTip.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>180, 56</value>
+  </metadata>
+  <metadata name="_phaseNameDataGridColumn.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="_phaseStartDataGridColumn.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="_phaseArcOnDataGridColumn.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="_phaseArcOffDataGridColumn.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="_phasePeakCurrentDataGridColumn.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="_phaseIsSeriesDataGridViewColumn.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="_phaseDataGridColumn.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="_materialsNameDataGridColumn.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="_materialEditDataGridColumn.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="PathDataGridViewColumn.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="_namePointBlockDataGridView.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="_typePointBlockDataGridView.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="_valuePointBlockDataGridView.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="_groupPointBlockDataGridColumn.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="_indexPointBlockDataGridColumn.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="_angleDataGridViewColumn.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="_parameterSweepDataGridViewColumn.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="_startSweepDataGridViewColumn.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="_finishSweedDataGridViewColumn.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="_incrementSweedDataGridViewColumn.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="_incWithAboveSweepDataGridView.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="_autoPhaseSweedDataGridViewColumn.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <data name="_txtDriverControlScript.Text" xml:space="preserve">
+    <value>--[[
+IMPORTANT -- The purpose of this script is to test the motor 
+(usually looping through a series of load torque and speed 
+values).  This script is called when the 'run script' button is
+(under the run tab) is pressed.
+--]]
+
+--[[
+Default:
+This script sweeps through voltage values, starting at the voltage
+defined by the voltage field under the Run tab, with an increment
+value defined below.  For each voltage value the torque is incremented
+starting from the Load Torque field in the Run tab, with an increment
+value defined below, until the motor stalls (stops turning clockwise), or 
+until the maximum current over all phases is greater than a variable
+defined below (maxCurr).  For each torque value the motor is allowed to
+settle (each an equilibrium), and then data is recorded.
+--]]
+---------------------------------------------------------------------
+-- Fill In these variables before running script
+
+-- Maximum current, this value should be the 
+-- same as the maximum current used to generate
+ -- the torque and flux linkage graphs 
+maxCurr = 100
+
+-- This is the amount of time (in seconds) needed 
+-- to allow the motor to reach equilibrium after 
+-- changing the speed or torque.
+settleTime = 0.5
+
+-- This number should be less than settleTime, 
+-- and defines when data starts to be recorded.
+-- data will then be recorded for (settleTime-startOutput)
+-- seconds Be careful not to record too much data.
+startOutput = .3
+
+-- Increment value for Torque
+torqueInc = 0.5
+
+-- Increment value for voltage
+voltInc = 1
+
+-- End of variables
+----------------------------------------------------------------------
+
+-- Keep looping until break until a break is encountered 
+while true do
+   
+    -- Reset the motor to the default values defined by the 
+    -- parameters under the Run tab.  After the reset the state
+    -- vector (x) will have the following values
+    -- x[0] = 0
+    -- x[1] = the value of the speed field (converted to rad/sec)
+    -- x[2] = the value of the load torque field 
+    reset()
+
+    -- Stores the max current see so far in this torque ramp
+    maxCurrIter = 0
+
+    -- While the motor is spinning clockwise (x[1] &gt;= 0) and 
+    -- the max current see so far is less than maxCurr
+    while (x[1] &gt;= 0 and maxCurrIter &lt; maxCurr)  do
+
+        -- Set the timer to 0
+        timeIter = 0
+        
+        -- The motor is moving clockwise, the max current see so far is less than
+        -- maxCurr, and the timer is less than settleTime 
+        while(x[1] &gt;= 0 and maxCurrIter &lt; maxCurr and timeIter &lt;= settleTime) do
+    
+            -- Execute one time step of the transient solution
+            update()
+    
+            -- Update maxCurrIter
+            for i= 0,numPhases-1 do
+                 if (x[i+3] &gt; maxCurrIter) then
+                    maxCurrIter = x[i+3]
+                end
+            end 
+
+            -- If the timer is greater than startOutput, output state information
+            if(timeIter &gt; startOutput) then
+	  -- This function runs the output script under the Run tab
+                output();
+            end
+
+            -- Update timer, timestep is a variable tied to the timestep
+            -- field under the run tab.
+            timeIter = timeIter + timeStep
+        end
+
+        -- increment the load torque
+        x[2] = x[2] + torqueInc
+    end 
+    
+    -- If the load torque never increment we are done, since
+    -- giving more voltage will cause the current to exceed maxCurr.
+    -- loadTorque is a variable tied to the loadTorque field under the
+    -- run tab, it is treated as the initial loadTorque.
+    if (x[2] &lt; loadTorque + torqueInc + 0.00001)  then
+        break;
+    end
+
+    -- Increment voltage, note that the variable ‘v’ is tied to the
+    -- motor control scrip, so changing it here will change it there
+    v = v + voltInc;
+end</value>
+  </data>
+  <data name="_txtMotorControl.Text" xml:space="preserve">
+    <value>--[[
+IMPORTANT -- The purpose of this script is to update the voltage vector
+(volts) for each phase.  This script script is ran at every time step.
+--]]
+
+--[[
+Default:
+This script sets to voltages for each phase based on the rotor angle.
+This script uses the built in function 'isOn(i)' to determine if phase i
+is firing -- as defined by the winding table under the winding tab.
+All firing phases are given a voltage value of 'v' which is a variable
+tied to the Voltage field under the run tab
+--]]
+
+-- loop through all phases, numPhases is a variable that
+-- holds the number of phases defined in the winding table
+-- under the winding tab
+for i = 0,numPhases-1 do
+
+   -- if the phase if firing (if the phase is green given the current 
+   -- rotor angle) then set its voltage to v
+   if isOn(i) then
+      volts[i] = v;
+   else
+      volts[i] = 0;
+   end
+end</value>
+  </data>
+  <metadata name="_phaseDataGridViewColumn.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="_errorDataGridViewColumn.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="_viewLogDataGridView.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="_editNetDataGridView.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="_plotDataGridViewColumn.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="_retrainNetDataGridView.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="_exportDataDataGridViewColumn.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="_netSaveGridViewColumn.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <metadata name="_netDataGridViewColumn.UserAddedColumn" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
+    <value>True</value>
+  </metadata>
+  <data name="_txtOutput.Text" xml:space="preserve">
+    <value>--[[
+IMPORTANT -- The purpose of this script is to output the state space
+for the current time step.  This output is saved to the file listed in
+the Output File below.
+--]]
+
+--[[
+Default:
+This script outputs the following all on one line:
+Time, Speed, Volts, Load Torque, Current (for each phase),
+Volts (for each phase), Torque (for each phase), DPhiDI (for each phase)
+ DPhiDTheta (for each phase), Electric Torque, Power In, Power Out, Efficiency
+
+This script uses the built in function write(value, header) which records the value
+under the given header.
+-]]
+
+write(time, "Time (sec)")
+write(x[1]* 60/(2*3.14159), "Speed (RPM)")
+write(v, "Volts (v)")
+write(x[2], "Load Torque (N*m)")
+
+electricTorque = 0
+totalVolts = 0
+totalCurrent = 0
+
+for i = 0,numPhases-1 do
+    index = 3+i
+    write(x[index], "Phase" .. i .. " Current (amp)")
+    write(volts[i], "Phase" .. i .. " Volts (v)")
+    write(torque[i], "Phase" .. i .. " Torque (N*m)")
+    write(dPhiDi[i], "Phase" .. i .. " DPhiDi ()")
+    write(dPhiDTheta[i], "Phase" .. i .. " DPhiDTheta ()")
+
+     totalCurrent = totalCurrent + x[index]
+     electricTorque = electricTorque + torque[i]
+     totalVolts = totalVolts + volts[i]
+end
+
+pIn = totalCurrent*totalVolts
+pOut = x[1]*x[2]
+eff = pOut/pIn*100
+          
+write(electricTorque, "Electric Torque (N*m)")
+write(pIn, "Power In (watt)")
+write(pOut, "Power Out (hp)")
+write(eff, "Efficiency (%)") </value>
+  </data>
+  <metadata name="_backGroundWorker.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>17, 56</value>
+  </metadata>
+  <metadata name="_pointBlockContextMenu.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>147, 17</value>
+  </metadata>
+  <metadata name="_backgroundWorkerSol.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <value>931, 17</value>
+  </metadata>
+</root>

@@ -1,0 +1,572 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">x86</Platform>
+    <ProductVersion>8.0.30703</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{D2141358-CA45-48D6-8D92-A1D1D305B49A}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>QuickMotorV2</RootNamespace>
+    <AssemblyName>QuickMotorV2</AssemblyName>
+    <TargetFrameworkVersion>v4.0</TargetFrameworkVersion>
+    <TargetFrameworkProfile>Client</TargetFrameworkProfile>
+    <FileAlignment>512</FileAlignment>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|x86' ">
+    <PlatformTarget>x86</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <StartupObject />
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Fann.Net, Version=1.0.4174.42810, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>bin\Debug\Fann.Net.dll</HintPath>
+      <EmbedInteropTypes>False</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="lua51">
+      <HintPath>..\..\..\..\..\Downloads\LuaInterface_2.0.3\lua51.dll</HintPath>
+      <EmbedInteropTypes>False</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="LuaInterface">
+      <HintPath>..\..\..\..\..\Downloads\LuaInterface_2.0.3\LuaInterface.dll</HintPath>
+      <EmbedInteropTypes>False</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="MathNet.Numerics">
+      <HintPath>..\..\..\..\..\Downloads\MathNet.Numerics-2.4.0.26\Net40\MathNet.Numerics.dll</HintPath>
+      <EmbedInteropTypes>False</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="Microsoft.Office.Interop.Excel, Version=12.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c">
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="Microsoft.Office.Interop.Word, Version=12.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c">
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="Office, Version=14.0.0.0, Culture=neutral, PublicKeyToken=71e9bce111e9429c, processorArchitecture=MSIL">
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="QuickMotorV2, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
+      <ExecutableExtension>.exe</ExecutableExtension>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration.Install" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Data.SqlServerCe, Version=3.5.1.0, Culture=neutral, PublicKeyToken=89845dcd8080cc91" />
+    <Reference Include="System.Management" />
+    <Reference Include="System.Numerics" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp">
+      <EmbedInteropTypes>False</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AddThreeDPlotForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AddThreeDPlotForm.designer.cs">
+      <DependentUpon>AddThreeDPlotForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AddTwoDPlotForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AddTwoDPlotForm.designer.cs">
+      <DependentUpon>AddTwoDPlotForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="AddValueForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="AddValueForm.designer.cs">
+      <DependentUpon>AddValueForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Angle.cs" />
+    <Compile Include="AngleControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ApproximateArea.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ApproximateArea.Designer.cs">
+      <DependentUpon>ApproximateArea.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ArcInfo.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="ArcInfo.Designer.cs">
+      <DependentUpon>ArcInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="BindingInputInterface.cs" />
+    <Compile Include="EditNetwork.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EditNetwork.Designer.cs">
+      <DependentUpon>EditNetwork.cs</DependentUpon>
+    </Compile>
+    <Compile Include="EnterTestNumber.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="EnterTestNumber.designer.cs">
+      <DependentUpon>EnterTestNumber.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ExportForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ExportForm.Designer.cs">
+      <DependentUpon>ExportForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FemmObject.cs" />
+    <Compile Include="FemmObjectShared.cs" />
+    <Compile Include="FLuxLinkageMaxMin.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FLuxLinkageMaxMin.Designer.cs">
+      <DependentUpon>FLuxLinkageMaxMin.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GraphDataForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GraphDataForm.designer.cs">
+      <DependentUpon>GraphDataForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FileNotFound.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FileNotFound.designer.cs">
+      <DependentUpon>FileNotFound.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Filter.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Filter.designer.cs">
+      <DependentUpon>Filter.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FilterData.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FilterData.designer.cs">
+      <DependentUpon>FilterData.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FluxLoadForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="FluxLoadForm.Designer.cs">
+      <DependentUpon>FluxLoadForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="GetRowName.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="GetRowName.designer.cs">
+      <DependentUpon>GetRowName.cs</DependentUpon>
+    </Compile>
+    <Compile Include="LogForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="LogForm.Designer.cs">
+      <DependentUpon>LogForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MyData.cs" />
+    <Compile Include="MyTable.cs" />
+    <Compile Include="MyThreeDPlot.cs" />
+    <Compile Include="MyTwoDGraph.cs" />
+    <Compile Include="MyTwoDPlot.cs" />
+    <Compile Include="MyValue.cs" />
+    <Compile Include="NeuralNetwork.cs" />
+    <Compile Include="PlotForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="PlotForm.Designer.cs">
+      <DependentUpon>PlotForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PointInfo.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="PointInfo.Designer.cs">
+      <DependentUpon>PointInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PointVector.cs" />
+    <Compile Include="DefaultFolderFilesForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="DefaultFolderFilesForm.Designer.cs">
+      <DependentUpon>DefaultFolderFilesForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="DefaultFolderFiles.cs" />
+    <Compile Include="FEAInput.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="FEAInput.Designer.cs">
+      <DependentUpon>FEAInput.cs</DependentUpon>
+    </Compile>
+    <Compile Include="FemmBlock.cs" />
+    <Compile Include="Constants.cs" />
+    <Compile Include="DoubleInputControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="DoubleInputControl.Designer.cs">
+      <DependentUpon>DoubleInputControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Events.cs" />
+    <Compile Include="FemmArcLine.cs" />
+    <Compile Include="FemmCircuit.cs" />
+    <Compile Include="FemmData.cs" />
+    <Compile Include="FemmMaterial.cs" />
+    <Compile Include="FemmPoint.cs" />
+    <Compile Include="FolderFilesUserControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="FolderFilesUserControl.Designer.cs">
+      <DependentUpon>FolderFilesUserControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="InputControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="InputControl.Designer.cs">
+      <DependentUpon>InputControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="IntInputControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="IntInputControl.Designer.cs">
+      <DependentUpon>IntInputControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="LeftWinding.cs" />
+    <Compile Include="MainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MainForm.Designer.cs">
+      <DependentUpon>MainForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MaterialsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MaterialsForm.Designer.cs">
+      <DependentUpon>MaterialsForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MaterialUserControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="MaterialUserControl.Designer.cs">
+      <DependentUpon>MaterialUserControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Motor.cs" />
+    <Compile Include="MotorPic.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="MotorPic.Designer.cs">
+      <DependentUpon>MotorPic.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MySortedList.cs" />
+    <Compile Include="OpenFolder.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="OpenFolder.Designer.cs">
+      <DependentUpon>OpenFolder.cs</DependentUpon>
+    </Compile>
+    <Compile Include="PercentInputControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="PercentInputControl.Designer.cs">
+      <DependentUpon>PercentInputControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Phase.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="RightWinding.cs" />
+    <Compile Include="Rotor.cs" />
+    <Compile Include="RotorLobe.cs" />
+    <Compile Include="RunForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="RunForm.Designer.cs">
+      <DependentUpon>RunForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="OpenFile.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="OpenFile.Designer.cs">
+      <DependentUpon>OpenFile.cs</DependentUpon>
+    </Compile>
+    <Compile Include="SetAngles.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="SetAngles.Designer.cs">
+      <DependentUpon>SetAngles.cs</DependentUpon>
+    </Compile>
+    <Compile Include="StaticFunctions.cs" />
+    <Compile Include="Stator.cs" />
+    <Compile Include="StatorTooth.cs" />
+    <Compile Include="SymmetricFemmObjectShared.cs" />
+    <Compile Include="ObjectShape.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="ObjectShape.Designer.cs">
+      <DependentUpon>ObjectShape.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TableViewForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TableViewForm.designer.cs">
+      <DependentUpon>TableViewForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TransRun.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="TransRun.Designer.cs">
+      <DependentUpon>TransRun.cs</DependentUpon>
+    </Compile>
+    <Compile Include="TransSol.cs" />
+    <Compile Include="Winding.cs" />
+    <Compile Include="WindingDirectionInput.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="WindingDirectionInput.Designer.cs">
+      <DependentUpon>WindingDirectionInput.cs</DependentUpon>
+    </Compile>
+    <Compile Include="WindingInput.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="WindingInput.Designer.cs">
+      <DependentUpon>WindingInput.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="AddThreeDPlotForm.resx">
+      <DependentUpon>AddThreeDPlotForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AddTwoDPlotForm.resx">
+      <DependentUpon>AddTwoDPlotForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="AddValueForm.resx">
+      <DependentUpon>AddValueForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ApproximateArea.resx">
+      <DependentUpon>ApproximateArea.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ArcInfo.resx">
+      <DependentUpon>ArcInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DefaultFolderFilesForm.resx">
+      <DependentUpon>DefaultFolderFilesForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="DoubleInputControl.resx">
+      <DependentUpon>DoubleInputControl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EditNetwork.resx">
+      <DependentUpon>EditNetwork.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="EnterTestNumber.resx">
+      <DependentUpon>EnterTestNumber.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ExportForm.resx">
+      <DependentUpon>ExportForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FEAInput.resx">
+      <DependentUpon>FEAInput.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FileNotFound.resx">
+      <DependentUpon>FileNotFound.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Filter.resx">
+      <DependentUpon>Filter.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FilterData.resx">
+      <DependentUpon>FilterData.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FLuxLinkageMaxMin.resx">
+      <DependentUpon>FLuxLinkageMaxMin.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FolderFilesUserControl.resx">
+      <DependentUpon>FolderFilesUserControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="FluxLoadForm.resx">
+      <DependentUpon>FluxLoadForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GetRowName.resx">
+      <DependentUpon>GetRowName.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="GraphDataForm.resx">
+      <DependentUpon>GraphDataForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="InputControl.resx">
+      <DependentUpon>InputControl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="IntInputControl.resx">
+      <DependentUpon>IntInputControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="LogForm.resx">
+      <DependentUpon>LogForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainForm.resx">
+      <DependentUpon>MainForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MaterialsForm.resx">
+      <DependentUpon>MaterialsForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MaterialUserControl.resx">
+      <DependentUpon>MaterialUserControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MotorPic.resx">
+      <DependentUpon>MotorPic.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="OpenFolder.resx">
+      <DependentUpon>OpenFolder.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PercentInputControl.resx">
+      <DependentUpon>PercentInputControl.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PlotForm.resx">
+      <DependentUpon>PlotForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="PointInfo.resx">
+      <DependentUpon>PointInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="RunForm.resx">
+      <DependentUpon>RunForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="OpenFile.resx">
+      <DependentUpon>OpenFile.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ObjectShape.resx">
+      <DependentUpon>ObjectShape.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="SetAngles.resx">
+      <DependentUpon>SetAngles.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TableViewForm.resx">
+      <DependentUpon>TableViewForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="TransRun.resx">
+      <DependentUpon>TransRun.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="WindingDirectionInput.resx">
+      <DependentUpon>WindingDirectionInput.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="WindingInput.resx">
+      <DependentUpon>WindingInput.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="App.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <COMReference Include="Femm">
+      <Guid>{04EF434A-1A91-495A-85AA-C625602B4AF4}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+    <COMReference Include="MLApp">
+      <Guid>{C36E46AB-6A81-457B-9F91-A7719A06287F}</Guid>
+      <VersionMajor>1</VersionMajor>
+      <VersionMinor>0</VersionMinor>
+      <Lcid>0</Lcid>
+      <WrapperTool>tlbimp</WrapperTool>
+      <Isolated>False</Isolated>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </COMReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="bin\Debug\Zoom-In-16x16.png" />
+    <None Include="bin\Debug\Zoom-Out-16x16.png" />
+    <None Include="bin\Debug\cursor.png" />
+    <None Include="bin\Debug\A_ZoomMarquee_Sm_N.png" />
+    <None Include="bin\Debug\cursor-openhand.png" />
+    <Content Include="DragAndDrop.cur" />
+    <Content Include="HandClosed.cur" />
+    <Content Include="HandOpen.cur" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include=".NETFramework,Version=v4.0,Profile=Client">
+      <Visible>False</Visible>
+      <ProductName>Microsoft .NET Framework 4 Client Profile %28x86 and x64%29</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.SQL.Server.Compact.3.5">
+      <Visible>False</Visible>
+      <ProductName>SQL Server Compact 3.5 SP2</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Windows.Installer.3.1">
+      <Visible>False</Visible>
+      <ProductName>Windows Installer 3.1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

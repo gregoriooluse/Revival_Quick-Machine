@@ -1,0 +1,868 @@
+IN
+0
+70
+100
+12
+38.1
+26.67
+2.96044842118381
+9.77506554164464
+8.001
+1.6002
+12.7
+False
+6
+0.2667
+26.4033
+5.28066
+16.2578890088634
+4.224528
+False
+True
+4
+0 False 0 34.63941 -1.479775 0 34
+0 False 0 28.23146 -1.479548 1 35
+0 False 0 27.84876 -4.863216 2 36
+0 False 0 26.22341 -4.860215 3 37
+4
+0 False 0 34.63941 1.479775 0 38
+0 False 0 28.23146 1.479548 1 39
+0 False 0 27.84876 4.863221 2 40
+0 False 0 26.22341 4.860221 3 41
+3
+0 False 0 -1 False 2.5 0 False 0 1
+0 False 0 -1 False 2.5 6.90566 False 1 2
+0 False 0 -1 False 2.5 0 False 2 3
+3
+0 False 0 -1 False 2.5 0 False 1 0
+0 False 0 -1 False 2.5 6.90566 False 2 1
+0 False 0 -1 False 2.5 0 False 3 2
+3
+0
+2
+3
+3
+0
+2
+3
+0
+True
+4
+0 False 0 30.7385 16.03817 0 44
+0 False 0 25.18894 12.8344 1 45
+0 False 0 26.54934 9.712703 2 46
+0 False 0 25.14025 8.902629 3 47
+4
+0 False 0 29.25872 18.60123 0 48
+0 False 0 23.70938 15.39705 1 49
+0 False 0 21.68612 18.13605 2 50
+0 False 0 20.28003 17.32078 3 51
+3
+0 False 0 -1 False 2.5 0 False 0 1
+0 False 0 -1 False 2.5 6.90566 False 1 2
+0 False 0 -1 False 2.5 0 False 2 3
+3
+0 False 0 -1 False 2.5 0 False 1 0
+0 False 0 -1 False 2.5 6.90566 False 2 1
+0 False 0 -1 False 2.5 0 False 3 2
+3
+0
+2
+3
+3
+0
+2
+3
+30
+True
+4
+0 False 0 18.60124 29.25871 0 54
+0 False 0 15.39706 23.70938 1 55
+0 False 0 18.13606 21.68612 2 56
+0 False 0 17.32078 20.28003 3 57
+4
+0 False 0 16.03818 30.73849 0 58
+0 False 0 12.8344 25.18893 1 59
+0 False 0 9.712705 26.54934 2 60
+0 False 0 8.902627 25.14025 3 61
+3
+0 False 0 -1 False 2.5 0 False 0 1
+0 False 0 -1 False 2.5 6.90566 False 1 2
+0 False 0 -1 False 2.5 0 False 2 3
+3
+0 False 0 -1 False 2.5 0 False 1 0
+0 False 0 -1 False 2.5 6.90566 False 2 1
+0 False 0 -1 False 2.5 0 False 3 2
+3
+0
+2
+3
+3
+0
+2
+3
+60
+True
+4
+0 False 0 1.479775 34.63941 0 64
+0 False 0 1.479548 28.23146 1 65
+0 False 0 4.863216 27.84876 2 66
+0 False 0 4.860215 26.22341 3 67
+4
+0 False 0 -1.479778 34.63941 0 68
+0 False 0 -1.479551 28.23146 1 69
+0 False 0 -4.863222 27.84876 2 70
+0 False 0 -4.860223 26.22341 3 71
+3
+0 False 0 -1 False 2.5 0 False 0 1
+0 False 0 -1 False 2.5 6.90566 False 1 2
+0 False 0 -1 False 2.5 0 False 2 3
+3
+0 False 0 -1 False 2.5 0 False 1 0
+0 False 0 -1 False 2.5 6.90566 False 2 1
+0 False 0 -1 False 2.5 0 False 3 2
+3
+0
+2
+3
+3
+0
+2
+3
+90
+True
+4
+0 False 0 -16.03816 30.7385 0 74
+0 False 0 -12.83439 25.18894 1 75
+0 False 0 -9.71272 26.54934 2 76
+0 False 0 -8.90262 25.14025 3 77
+4
+0 False 0 -18.60122 29.25872 0 78
+0 False 0 -15.39705 23.70938 1 79
+0 False 0 -18.13605 21.68612 2 80
+0 False 0 -17.32078 20.28003 3 81
+3
+0 False 0 -1 False 2.5 0 False 0 1
+0 False 0 -1 False 2.5 6.90566 False 1 2
+0 False 0 -1 False 2.5 0 False 2 3
+3
+0 False 0 -1 False 2.5 0 False 1 0
+0 False 0 -1 False 2.5 6.90566 False 2 1
+0 False 0 -1 False 2.5 0 False 3 2
+3
+0
+2
+3
+3
+0
+2
+3
+120
+True
+4
+0 False 0 -29.25872 18.60122 0 84
+0 False 0 -23.70939 15.39705 1 85
+0 False 0 -21.68611 18.13606 2 86
+0 False 0 -20.28004 17.32077 3 87
+4
+0 False 0 -30.73849 16.03819 0 88
+0 False 0 -25.18893 12.8344 1 89
+0 False 0 -26.54934 9.712708 2 90
+0 False 0 -25.14025 8.902632 3 91
+3
+0 False 0 -1 False 2.5 0 False 0 1
+0 False 0 -1 False 2.5 6.90566 False 1 2
+0 False 0 -1 False 2.5 0 False 2 3
+3
+0 False 0 -1 False 2.5 0 False 1 0
+0 False 0 -1 False 2.5 6.90566 False 2 1
+0 False 0 -1 False 2.5 0 False 3 2
+3
+0
+2
+3
+3
+0
+2
+3
+150
+True
+4
+0 False 0 -34.6394 1.479802 0 94
+0 False 0 -28.23145 1.479571 1 95
+0 False 0 -27.84876 4.863212 2 96
+0 False 0 -26.22341 4.860236 3 97
+4
+0 False 0 -34.63941 -1.479776 0 98
+0 False 0 -28.23146 -1.479549 1 99
+0 False 0 -27.84876 -4.863224 2 100
+0 False 0 -26.22341 -4.860221 3 101
+3
+0 False 0 -1 False 2.5 0 False 0 1
+0 False 0 -1 False 2.5 6.90566 False 1 2
+0 False 0 -1 False 2.5 0 False 2 3
+3
+0 False 0 -1 False 2.5 0 False 1 0
+0 False 0 -1 False 2.5 6.90566 False 2 1
+0 False 0 -1 False 2.5 0 False 3 2
+3
+0
+2
+3
+3
+0
+2
+3
+180
+True
+4
+0 False 0 -30.73849 -16.03819 0 104
+0 False 0 -25.18893 -12.83441 1 105
+0 False 0 -26.54935 -9.712693 2 106
+0 False 0 -25.14024 -8.902642 3 107
+4
+0 False 0 -29.25872 -18.60122 0 108
+0 False 0 -23.70938 -15.39705 1 109
+0 False 0 -21.68612 -18.13605 2 110
+0 False 0 -20.28003 -17.32078 3 111
+3
+0 False 0 -1 False 2.5 0 False 0 1
+0 False 0 -1 False 2.5 6.90566 False 1 2
+0 False 0 -1 False 2.5 0 False 2 3
+3
+0 False 0 -1 False 2.5 0 False 1 0
+0 False 0 -1 False 2.5 6.90566 False 2 1
+0 False 0 -1 False 2.5 0 False 3 2
+3
+0
+2
+3
+3
+0
+2
+3
+210
+True
+4
+0 False 0 -18.60124 -29.25871 0 114
+0 False 0 -15.39707 -23.70938 1 115
+0 False 0 -18.13604 -21.68613 2 116
+0 False 0 -17.32079 -20.28002 3 117
+4
+0 False 0 -16.03819 -30.73849 0 118
+0 False 0 -12.83441 -25.18893 1 119
+0 False 0 -9.712715 -26.54934 2 120
+0 False 0 -8.90264 -25.14025 3 121
+3
+0 False 0 -1 False 2.5 0 False 0 1
+0 False 0 -1 False 2.5 6.90566 False 1 2
+0 False 0 -1 False 2.5 0 False 2 3
+3
+0 False 0 -1 False 2.5 0 False 1 0
+0 False 0 -1 False 2.5 6.90566 False 2 1
+0 False 0 -1 False 2.5 0 False 3 2
+3
+0
+2
+3
+3
+0
+2
+3
+240
+True
+4
+0 False 0 -1.47978 -34.63941 0 124
+0 False 0 -1.479553 -28.23146 1 125
+0 False 0 -4.863234 -27.84875 2 126
+0 False 0 -4.860219 -26.22341 3 127
+4
+0 False 0 1.479765 -34.63941 0 128
+0 False 0 1.47954 -28.23146 1 129
+0 False 0 4.863208 -27.84876 2 130
+0 False 0 4.860207 -26.22341 3 131
+3
+0 False 0 -1 False 2.5 0 False 0 1
+0 False 0 -1 False 2.5 6.90566 False 1 2
+0 False 0 -1 False 2.5 0 False 2 3
+3
+0 False 0 -1 False 2.5 0 False 1 0
+0 False 0 -1 False 2.5 6.90566 False 2 1
+0 False 0 -1 False 2.5 0 False 3 2
+3
+0
+2
+3
+3
+0
+2
+3
+270
+True
+4
+0 False 0 16.03814 -30.73851 0 134
+0 False 0 12.83438 -25.18894 1 135
+0 False 0 9.712704 -26.54934 2 136
+0 False 0 8.902617 -25.14025 3 137
+4
+0 False 0 18.60121 -29.25873 0 138
+0 False 0 15.39705 -23.70939 1 139
+0 False 0 18.13604 -21.68613 2 140
+0 False 0 17.32077 -20.28004 3 141
+3
+0 False 0 -1 False 2.5 0 False 0 1
+0 False 0 -1 False 2.5 6.90566 False 1 2
+0 False 0 -1 False 2.5 0 False 2 3
+3
+0 False 0 -1 False 2.5 0 False 1 0
+0 False 0 -1 False 2.5 6.90566 False 2 1
+0 False 0 -1 False 2.5 0 False 3 2
+3
+0
+2
+3
+3
+0
+2
+3
+300
+True
+4
+0 False 0 29.25871 -18.60124 0 144
+0 False 0 23.70938 -15.39706 1 145
+0 False 0 21.6861 -18.13608 2 146
+0 False 0 20.28003 -17.32078 3 147
+4
+0 False 0 30.73849 -16.0382 0 148
+0 False 0 25.18893 -12.83441 1 149
+0 False 0 26.54934 -9.712724 2 150
+0 False 0 25.14024 -8.902648 3 151
+3
+0 False 0 -1 False 2.5 0 False 0 1
+0 False 0 -1 False 2.5 6.90566 False 1 2
+0 False 0 -1 False 2.5 0 False 2 3
+3
+0 False 0 -1 False 2.5 0 False 1 0
+0 False 0 -1 False 2.5 6.90566 False 2 1
+0 False 0 -1 False 2.5 0 False 3 2
+3
+0
+2
+3
+3
+0
+2
+3
+329.9999
+True
+2
+0 False 0 20.70568 -7.948157 0 1
+0 False 0 25.1618 -8.001114 1 2
+2
+0 False 0 20.70567 7.94817 0 3
+0 False 0 25.16179 8.001143 1 4
+1
+0 False 0 -1 False 2.5 0 False 0 1
+1
+0 False 0 -1 False 2.5 0 False 1 0
+2
+0
+1
+2
+0
+1
+0
+0 True 0 19.20737 -11.08937 0 0
+9.000004
+True
+0 True 0 19.20739 11.08939 0 5
+9.000004
+True
+True
+2
+0 False 0 17.23614 13.95756 0 6
+0 False 0 19.51009 17.79019 1 7
+2
+0 False 0 3.46949 21.90571 0 8
+0 False 0 5.651683 25.79132 1 9
+1
+0 False 0 -1 False 2.5 0 False 0 1
+1
+0 False 0 -1 False 2.5 0 False 1 0
+2
+0
+1
+2
+0
+1
+60.00002
+0 True 0 19.20739 11.08938 0 5
+9.000024
+True
+0 True 0 -2.47647E-05 22.17877 0 10
+9.000004
+True
+True
+2
+0 False 0 -3.469508 21.90571 0 11
+0 False 0 -5.651706 25.79133 1 12
+2
+0 False 0 -17.23615 13.95753 0 13
+0 False 0 -19.51009 17.79018 1 14
+1
+0 False 0 -1 False 2.5 0 False 0 1
+1
+0 False 0 -1 False 2.5 0 False 1 0
+2
+0
+1
+2
+0
+1
+120
+0 True 0 -3.534036E-05 22.17877 0 10
+9.00001
+True
+0 True 0 -19.20743 11.0893 0 15
+8.999976
+True
+True
+2
+0 False 0 -20.70573 7.947982 0 16
+0 False 0 -25.16189 8.00086 1 17
+2
+0 False 0 -20.70541 -7.948847 0 18
+0 False 0 -25.16154 -8.001958 1 19
+1
+0 False 0 -1 False 2.5 0 False 0 1
+1
+0 False 0 -1 False 2.5 0 False 1 0
+2
+0
+1
+2
+0
+1
+180
+0 True 0 -19.20743 11.0893 0 15
+9.000004
+True
+0 True 0 -19.20697 -11.0901 0 20
+9.000004
+True
+True
+2
+0 False 0 -17.23561 -13.9582 0 21
+0 False 0 -19.50954 -17.79079 1 22
+2
+0 False 0 -3.469264 -21.90576 0 23
+0 False 0 -5.651467 -25.79138 1 24
+1
+0 False 0 -1 False 2.5 0 False 0 1
+1
+0 False 0 -1 False 2.5 0 False 1 0
+2
+0
+1
+2
+0
+1
+240
+0 True 0 -19.20697 -11.0901 0 20
+9.000031
+True
+0 True 0 0.0001800508 -22.17878 0 25
+9.000004
+True
+True
+2
+0 False 0 3.469726 -21.90569 0 26
+0 False 0 5.651934 -25.79127 1 27
+2
+0 False 0 17.23613 -13.95754 0 28
+0 False 0 19.51012 -17.79016 1 29
+1
+0 False 0 -1 False 2.5 0 False 0 1
+1
+0 False 0 -1 False 2.5 0 False 1 0
+2
+0
+1
+2
+0
+1
+300
+0 True 0 0.0001800508 -22.17878 0 25
+9.000058
+True
+0 True 0 19.20737 -11.08937 0 0
+9.000004
+True
+2.343684
+True
+119
+70
+100
+Out
+0
+0 True 0 27.30692 -7.316873 0 33
+0 True 0 33.48961 -8.973524 0 32
+11.99999
+False
+12.55383
+True
+True
+119
+70
+100
+In
+0
+0 True 0 27.30692 7.316866 0 43
+0 True 0 33.48962 8.973516 0 42
+11.99999
+False
+12.55386
+True
+True
+119
+70
+100
+In
+1
+0 True 0 27.30692 7.316866 0 43
+0 True 0 33.48962 8.973516 0 42
+12
+False
+12.55385
+True
+True
+119
+70
+100
+Out
+1
+0 True 0 19.99005 19.99005 0 53
+0 True 0 24.5161 24.5161 0 52
+12
+False
+12.55385
+True
+True
+119
+70
+100
+In
+2
+0 True 0 19.99005 19.99005 0 53
+0 True 0 24.5161 24.5161 0 52
+12
+False
+12.55385
+True
+True
+119
+70
+100
+Out
+2
+0 True 0 7.316866 27.30692 0 63
+0 True 0 8.973516 33.48962 0 62
+12
+False
+12.55385
+True
+True
+119
+70
+100
+Out
+3
+0 True 0 7.316866 27.30692 0 63
+0 True 0 8.973516 33.48962 0 62
+12
+False
+12.55385
+True
+True
+119
+70
+100
+In
+3
+0 True 0 -7.316869 27.30692 0 73
+0 True 0 -8.973519 33.48962 0 72
+12
+False
+12.55385
+True
+True
+119
+70
+100
+Out
+4
+0 True 0 -7.316869 27.30692 0 73
+0 True 0 -8.973519 33.48962 0 72
+12
+False
+12.55385
+True
+True
+119
+70
+100
+In
+4
+0 True 0 -19.99005 19.99005 0 83
+0 True 0 -24.5161 24.5161 0 82
+12
+False
+12.55385
+True
+True
+119
+70
+100
+In
+5
+0 True 0 -19.99005 19.99005 0 83
+0 True 0 -24.5161 24.5161 0 82
+12
+False
+12.55385
+True
+True
+119
+70
+100
+Out
+5
+0 True 0 -27.30692 7.316869 0 93
+0 True 0 -33.48961 8.973518 0 92
+12
+False
+12.55385
+True
+True
+119
+70
+100
+In
+6
+0 True 0 -27.30692 7.316869 0 93
+0 True 0 -33.48961 8.973518 0 92
+12
+False
+12.55385
+True
+True
+119
+70
+100
+Out
+6
+0 True 0 -27.30692 -7.316861 0 103
+0 True 0 -33.48961 -8.973507 0 102
+12
+False
+12.55385
+True
+True
+119
+70
+100
+Out
+7
+0 True 0 -27.30692 -7.316861 0 103
+0 True 0 -33.48961 -8.973507 0 102
+11.99999
+False
+12.55383
+True
+True
+119
+70
+100
+In
+7
+0 True 0 -19.99006 -19.99004 0 113
+0 True 0 -24.51611 -24.51609 0 112
+11.99999
+False
+12.55383
+True
+True
+119
+70
+100
+Out
+8
+0 True 0 -19.99006 -19.99004 0 113
+0 True 0 -24.51611 -24.51609 0 112
+11.99999
+False
+12.55383
+True
+True
+119
+70
+100
+In
+8
+0 True 0 -7.316877 -27.30691 0 123
+0 True 0 -8.97353 -33.48961 0 122
+11.99999
+False
+12.55383
+True
+True
+119
+70
+100
+In
+9
+0 True 0 -7.316877 -27.30691 0 123
+0 True 0 -8.97353 -33.48961 0 122
+11.99999
+False
+12.55386
+True
+True
+119
+70
+100
+Out
+9
+0 True 0 7.316852 -27.30692 0 133
+0 True 0 8.973498 -33.48962 0 132
+11.99999
+False
+12.55383
+True
+True
+119
+70
+100
+In
+10
+0 True 0 7.316852 -27.30692 0 133
+0 True 0 8.973498 -33.48962 0 132
+12.00001
+False
+12.55386
+True
+True
+119
+70
+100
+Out
+10
+0 True 0 19.99004 -19.99006 0 143
+0 True 0 24.51608 -24.51611 0 142
+11.99999
+False
+12.55383
+True
+True
+119
+70
+100
+Out
+11
+0 True 0 19.99004 -19.99006 0 143
+0 True 0 24.51608 -24.51611 0 142
+12.00001
+False
+12.55386
+True
+True
+119
+70
+100
+In
+11
+0 True 0 27.30692 -7.316873 0 33
+0 True 0 33.48961 -8.973524 0 32
+11.99999
+False
+12.55383
+True
+2
+0
+0.03246295
+0.4911357
+0.5560619
+20
+True
+6
+1
+3
+5
+7
+9
+11
+6
+1
+3
+5
+7
+9
+11
+1
+0.5560623
+0.4911357
+0.5560619
+20
+True
+6
+0
+2
+4
+6
+8
+10
+6
+0
+2
+4
+6
+8
+10
+3
+C:\Program Files\Quick Machine\Material\Default\M-19 Steel
+C:\Program Files\Quick Machine\Material\Default\Coil
+C:\Program Files\Quick Machine\Material\Default\Air
+M-19 Steel
+-1
+M-19 Steel
+-1
+Coil
+-1
+Air
+-1
+C:\Users\Michael\Documents\Quick Machine\FemmScripts\ScriptTest.lua
+C:\Users\Michael\Documents\Quick Machine\FemmModels\ModelTest.fem
+1
+PhaseA Peak Current
+1
+100
+2
+
+
+False
+0
+False
+
+False
+
+True
+20
+0
+-- Select the rotor
+mo_groupselectblock(2)
+
+-- Calculating the torque acting on the rotor
+Torque = mo_blockintegral(22)
+
+-- Output the value to file
+write(default_file, Torque)
